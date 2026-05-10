@@ -1,0 +1,23 @@
+# 核心依赖
+torch>=2.0.0
+torchvision>=0.15.0
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 数据处理
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# 可视化 & Demo
+matplotlib>=3.7.0
+streamlit>=1.28.0
+
+# 推理优化
+onnxruntime>=1.15.0
+
+# TTS 语音输出
+pyttsx3>=2.90
+
+# 进度展示
+tqdm>=4.65.0
